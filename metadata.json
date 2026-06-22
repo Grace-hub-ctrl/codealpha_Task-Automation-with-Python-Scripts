@@ -1,0 +1,6 @@
+{
+  "name": "Webpage Title Scraper",
+  "description": "An interactive automation playground to execute, customize, and monitor Python scripts that scrape webpage titles and save them to formatted output files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
